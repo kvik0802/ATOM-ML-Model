@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# model weights / checkpoints (downloaded or trained)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.joblib
+*.pkl
+
+# data outputs
+atom_detection/
+outputs/
+runs/
+output/
+
+.ipynb_checkpoints/
+.DS_Store
+
+# CatBoost training artifacts
+catboost_info/
